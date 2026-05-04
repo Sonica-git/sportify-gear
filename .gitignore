@@ -1,0 +1,38 @@
+# Laravel / PHP
+/vendor
+/node_modules
+
+# Environment file (VERY IMPORTANT)
+.env
+.env.backup
+.env.production
+
+# Build files
+/public/build
+/public/hot
+
+# Storage
+/storage/*.key
+/storage/pail
+/storage/framework/cache
+/storage/framework/sessions
+/storage/framework/views
+/storage/logs
+
+# IDE files
+.vscode
+.zed
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Testing
+.phpunit.cache
+
+# Homestead
+Homestead.json
+Homestead.yaml
+
+# Authentication
+auth.json
